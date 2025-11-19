@@ -1,0 +1,102 @@
+const enum TABLE_PARAMS {
+  SEARCH = "search",
+  FILTER = "filters",
+  PAGE = "page",
+  PAGE_SIZE = "pageSize",
+  SORT_ORDER = "order",
+  SORT_FIELD = "field",
+  TAB = "tab",
+  PARENT = "parent",
+  CHILD = "child",
+  LAUNCH_LISTING_TYPE = "listing",
+  REPORTING_GROUP1 = "group1",
+  REPORTING_GROUP2 = "group2",
+  REPORTING_GROUP3 = "group3",
+  DETAIL_REPORTING_GROUP1 = "detailgroup1",
+  DETAIL_REPORTING_GROUP2 = "detailgroup2",
+  DETAIL_REPORTING_GROUP3 = "detailgroup3",
+  REPORTING_LEVEL1_ID = "level1",
+  REPORTING_LEVEL2_ID = "level2",
+  REPORTING_LEVEL3_ID = "level3",
+  REPORTING_START_DATE_1_ID = "start",
+  REPORTING_END_DATE_1_ID = "end",
+  REPORTING_TZ_1_ID = "tz",
+  REPORTING_START_DATE_2_ID = "start1",
+  REPORTING_END_DATE_2_ID = "end1",
+  REPORTING_TZ_2_ID = "tz1",
+
+  SPYDER_START_DATE_11_ID = "start11",
+  SPYDER_END_DATE_11_ID = "end11",
+  SPYDER_TZ_11_ID = "tz11",
+  SPYDER_START_DATE_12_ID = "start12",
+  SPYDER_END_DATE_12_ID = "end12",
+  SPYDER_TZ_12_ID = "tz12",
+
+  REPORTING_OPEN_TAB_ID = "openId",
+  REPORTING_OPEN_TAB_GROUP = "openGroup",
+  LAUNCH_FROM_REPORTS = "fromReports",
+  REPORT_TYPE = "reportType",
+  REPORT_TYPE_DRAWER = "reportTypeDrawer",
+  REPORT_STATUS_FILTER = "statusFilter",
+  REPORT_ROI_FILTER = "roiFilter",
+  IS_HIDDEN_ZEROES = "isHiddenZeroes",
+  IS_HIDDEN_ZEROES_DRAWER = "isHiddenZeroesDrawer",
+  IS_HIGH_BUDGET_UTILIZATION = "isHighBudgetUtilization",
+  IS_HIGH_BUDGET_UTILIZATION_DRAWER = "isHighBudgetUtilizationDrawer",
+}
+
+const TABLE_PAGE_SIZES = [10, 20, 50, 100, 200, 500, 1000];
+
+const DEFAULT_TABLE_PAGE_SIZE = TABLE_PAGE_SIZES[1];
+
+const DEFAULT_REPORTING_TABLE_PAGE_SIZE = TABLE_PAGE_SIZES[3];
+
+const DEFAULT_SELECTED_TABLE_COLUMN_SET_ID = "default";
+
+const DEFAULT_CELL_WIDTH = 150;
+const DEFAULT_CELL_MIN_WIDTH = 150;
+const ACTION_CELL_MAX_WIDTH = 100;
+
+enum FORMATTED_COLUMN {
+  CURRENCY,
+  PERCENTAGE,
+  FLOAT,
+  NUMBER,
+  PROFIT_LOSS,
+  REPORTING_NAME,
+  BUDGET,
+}
+
+export {
+  TABLE_PARAMS,
+  TABLE_PAGE_SIZES,
+  DEFAULT_TABLE_PAGE_SIZE,
+  DEFAULT_REPORTING_TABLE_PAGE_SIZE,
+  DEFAULT_SELECTED_TABLE_COLUMN_SET_ID,
+  DEFAULT_CELL_WIDTH,
+  DEFAULT_CELL_MIN_WIDTH,
+  ACTION_CELL_MAX_WIDTH,
+  FORMATTED_COLUMN,
+};
+export const COLUMN_SORTING_ASCEND = "ascend";
+export const COLUMN_SORTING_DESCEND = "descend";
+export const COLUMN_DATA_INDEX = {
+  NAME: "name",
+};
+
+export const ROUTES_NAME = {
+  REPORTING_ROUTE: "/reports",
+  FUNNEL_ENGINE: "/funnel-engine",
+};
+
+enum TABLE_SIZES {
+  SMALL = "small",
+  MIDDLE = "middle",
+  LARGE = "large",
+}
+
+const NESTED_LEVEL_1_EMPTY_ROW_KEY = "nested-level-1-";
+
+export { TABLE_SIZES, NESTED_LEVEL_1_EMPTY_ROW_KEY };
+
+export type TableSizeType = TABLE_SIZES;

@@ -1,0 +1,33 @@
+{
+  "compilerOptions": {
+    "tsBuildInfoFile": "./node_modules/.tmp/tsconfig.app.tsbuildinfo", // Path to store incremental build info.
+    "target": "ES2020", // Compiles down to ES2020 (modern JavaScript)
+    "useDefineForClassFields": true, // Ensures class fields are emitted according to ES2022 standards
+    "lib": ["ES2020", "ES2021", "DOM", "DOM.Iterable"], // Libraries available for compilation (modern JavaScript and DOM)
+    "module": "ESNext", // Output ESNext modules, which are suitable for modern bundlers like Vite
+    "skipLibCheck": true, // Skip type-checking of declaration files (.d.ts)
+
+    /* Bundler mode */
+    "moduleResolution": "bundler", // Resolve modules like a bundler (helpful for Vite and other bundlers)
+    "allowImportingTsExtensions": true, // Allows `.ts` and `.tsx` extensions in imports (useful if you need them)
+    "allowSyntheticDefaultImports": true, // Allow synthetic default imports for non-ES modules
+    "isolatedModules": true, // Ensures files are isolated from each other (e.g., ensures no global declarations)
+    "moduleDetection": "force", // Force all files to be treated as modules (recommended for Vite)
+    "noEmit": true, // No files will be emitted, only type checking will be done
+    "jsx": "react-jsx", // JSX transformation for React (supports React 17 and later)
+
+    /* Linting */
+    "strict": true, // Enable all strict type-checking options
+    "noUnusedLocals": true, // Report unused local variables
+    "noUnusedParameters": true, // Report unused function parameters
+    "noFallthroughCasesInSwitch": true, // Prevent fallthrough behavior in switch statements
+    "noUncheckedSideEffectImports": true, // Ensure that imports are used for side effects
+    "types": ["vite-plugin-svgr/client"], // Global types for `vite-plugin-svgr`
+
+    "esModuleInterop": true, // Ensure compatibility between CommonJS and ESModules
+    "forceConsistentCasingInFileNames": true, // Ensure consistent casing in filenames
+    "resolveJsonModule": true, // Allow importing JSON files as modules
+    "baseUrl": "src" // Set the base URL for module resolution to "src"
+  },
+  "include": ["src", "package.d.ts"] // Only includes files from the "src" directory for type checking
+}
